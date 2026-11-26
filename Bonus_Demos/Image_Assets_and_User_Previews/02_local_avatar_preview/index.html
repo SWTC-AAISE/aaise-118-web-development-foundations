@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Avatar Preview</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="profile-editor" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Front-end preview practice</p>
+          <h1 id="page-title">Choose a temporary profile image</h1>
+          <p>
+            Select an image to preview it in this browser session. This demo
+            does not upload or permanently save the selected file.
+          </p>
+        </div>
+
+        <div class="editor-layout">
+          <div class="avatar-panel">
+            <img
+              id="avatar-preview"
+              class="avatar-preview"
+              src="assets/images/default-avatar.webp"
+              alt="Default profile avatar preview"
+              width="800"
+              height="800"
+            />
+            <p class="preview-label">Current preview</p>
+          </div>
+
+          <form id="avatar-form" class="avatar-form" novalidate>
+            <div class="field-group">
+              <label for="avatar-file">Choose an image</label>
+              <input
+                id="avatar-file"
+                name="avatar-file"
+                type="file"
+                accept="image/*"
+                aria-describedby="file-help preview-status"
+              />
+              <p id="file-help" class="help-text">
+                PNG, JPEG, WebP, or GIF. Maximum file size: 4 MB.
+              </p>
+            </div>
+
+            <div class="button-row">
+              <button
+                id="clear-preview"
+                class="button button--secondary"
+                type="button"
+                disabled
+              >
+                Clear preview
+              </button>
+            </div>
+
+            <p id="preview-status" class="status" aria-live="polite">
+              Default avatar displayed. No file has been selected.
+            </p>
+
+            <div class="boundary-note">
+              <strong>Preview only:</strong>
+              Refreshing the page restores the default avatar because no backend
+              or storage service receives this file.
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

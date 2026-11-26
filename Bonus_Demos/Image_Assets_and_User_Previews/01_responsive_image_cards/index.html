@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trail Kit Image Cards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#main-content">Trail Kit</a>
+      <span class="collection-label">Weekend essentials</span>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <nav class="version-nav" aria-label="Demo versions">
+      <p>Compare demo versions</p>
+      <div class="version-links">
+        <a class="version-link" href="initial.html">1. Problem version</a>
+        <span class="version-link version-link--current" aria-current="page">2. Corrected version</span>
+      </div>
+    </nav>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Application-owned images</p>
+      <h1 id="page-title">A corrected catalog with stable, responsive media</h1>
+      <p>
+        A controlled media region keeps differently composed images useful while
+        the card grid moves through desktop, tablet, and mobile layouts.
+      </p>
+    </section>
+
+    <section class="product-grid" aria-label="Trail products">
+      <article class="product-card">
+        <div class="product-media">
+          <img
+            class="product-image product-image--daypack"
+            src="assets/images/products/daypack.webp"
+            alt="Forest green daypack with tan straps on a light studio background"
+            width="1200"
+            height="800"
+          >
+        </div>
+        <div class="product-copy">
+          <p class="product-type">Carry</p>
+          <h2>Ridgeline Daypack</h2>
+          <p>Compact storage for a short trail, commute, or day trip.</p>
+          <span class="price">$68</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img
+            class="product-image product-image--contain"
+            src="assets/images/products/bottle.webp"
+            alt="Teal insulated water bottle with a silver cap"
+            width="1200"
+            height="800"
+            loading="lazy"
+          >
+        </div>
+        <div class="product-copy">
+          <p class="product-type">Hydrate</p>
+          <h2>Northline Bottle</h2>
+          <p>A reusable insulated bottle sized for everyday travel.</p>
+          <span class="price">$28</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img
+            class="product-image product-image--journal"
+            src="assets/images/products/trail-journal.webp"
+            alt="Open field journal with a pencil and a pressed leaf"
+            width="1200"
+            height="800"
+            loading="lazy"
+          >
+        </div>
+        <div class="product-copy">
+          <p class="product-type">Record</p>
+          <h2>Field Notes Journal</h2>
+          <p>Weather-resistant pages for observations, maps, and plans.</p>
+          <span class="price">$16</span>
+        </div>
+      </article>
+    </section>
+
+    <aside class="implementation-note" aria-labelledby="implementation-title">
+      <h2 id="implementation-title">Project convention</h2>
+      <p>
+        This course stores developer-provided media under
+        <code>assets/images/</code>. Other project setups may use
+        <code>public/</code>; follow the convention established by that project.
+      </p>
+    </aside>
+  </main>
+</body>
+</html>

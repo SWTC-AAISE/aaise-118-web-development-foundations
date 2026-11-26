@@ -1,0 +1,268 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #162438;
+  background: #eef2f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 18rem;
+  background: #eef2f4;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.site-header {
+  background: #12334a;
+  color: #ffffff;
+  border-bottom: 0.3rem solid #e5aa32;
+}
+
+.header-inner,
+.page-shell {
+  width: min(70rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.header-inner {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.35rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.collection-label {
+  color: #d9e8ec;
+  font-size: 0.95rem;
+}
+
+.page-shell {
+  padding-block: 3rem 4rem;
+}
+
+.version-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #cbd5da;
+  border-radius: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.version-nav p {
+  margin: 0;
+  color: #536273;
+  font-weight: 750;
+}
+
+.version-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.version-link {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #9fb0b8;
+  border-radius: 0.25rem;
+  color: #0f665d;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.version-link--current {
+  background: #12334a;
+  border-color: #12334a;
+  color: #ffffff;
+}
+
+.intro {
+  max-width: 48rem;
+  margin-bottom: 2rem;
+}
+
+.eyebrow,
+.product-type {
+  margin: 0 0 0.45rem;
+  color: #187467;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+.intro > p:last-child {
+  color: #4a596a;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.product-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #cbd5da;
+  border-radius: 0.45rem;
+  box-shadow: 0 0.45rem 1rem rgb(18 51 74 / 0.08);
+}
+
+.product-media {
+  aspect-ratio: 4 / 3;
+  background: #dde5e8;
+  border-bottom: 1px solid #d4dde1;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-image--daypack {
+  object-position: 50% 46%;
+}
+
+.product-image--journal {
+  object-position: 50% 50%;
+}
+
+.product-image--contain {
+  object-fit: contain;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+}
+
+.product-copy {
+  padding: 1.25rem;
+}
+
+.product-copy h2 {
+  margin-bottom: 0.6rem;
+  font-size: 1.2rem;
+}
+
+.product-copy > p:not(.product-type) {
+  min-height: 3.2rem;
+  margin-bottom: 1rem;
+  color: #536273;
+  line-height: 1.55;
+}
+
+.price {
+  color: #9a5b08;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.implementation-note {
+  margin-top: 2rem;
+  padding: 1.2rem 1.35rem;
+  background: #e4f1ef;
+  border-left: 0.3rem solid #187467;
+  border-radius: 0.25rem;
+}
+
+.implementation-note h2 {
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+}
+
+.implementation-note p {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+code {
+  padding: 0.08rem 0.3rem;
+  background: #ffffff;
+  border: 1px solid #cbd5da;
+  border-radius: 0.2rem;
+  color: #12334a;
+}
+
+@media (max-width: 52rem) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-media {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (max-width: 36rem) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 0.8rem;
+  }
+
+  .page-shell {
+    padding-top: 2rem;
+  }
+
+  .version-nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .version-links {
+    align-items: stretch;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .product-image--contain {
+    padding: 0.65rem;
+  }
+
+  .product-copy > p:not(.product-type) {
+    min-height: 0;
+  }
+}
